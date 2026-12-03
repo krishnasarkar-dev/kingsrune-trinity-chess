@@ -1,0 +1,10 @@
+{
+  "loadingScreenType": "none",
+  "device": {
+    "useBuiltInOrientationPopup": false
+  },
+  "advertisement": {
+    "useBuiltInErrorPopup": false,
+    "useAdvertisementErrorPopup": false
+  }
+}
